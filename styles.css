@@ -8,14 +8,14 @@ body {
   font-family: Arial, sans-serif;
 }
 
-header {
+.header {
   background-color: #011e29;
   color: white;
   text-align: center;
   padding: 16px;
 }
 
-header h2 {
+.header h2 {
   margin: 0;
 }
 
