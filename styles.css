@@ -27,7 +27,12 @@ body {
   padding: 10px;
 }
 
-.latest-news-section,
+.latest-news-section {
+  background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+}
+
 .main-article-section,
 .pictorial-news-section {
   background-color: white;
