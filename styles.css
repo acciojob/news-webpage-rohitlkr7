@@ -29,21 +29,29 @@ body {
 
 .latest-news-section {
   background-color: white;
-  padding: 16px;
+  padding: 10px;
+  width:25%;	
   border-radius: 12px;
+  text-align:center;	
 }
 
-.main-article-section,
-.pictorial-news-section {
+.main-article-section {
   background-color: white;
   padding: 16px;
   border-radius: 12px;
-  width: 33%;
+  width: 50%;	
   text-align: center;
 }
 
 .latest-news-section ul {
   text-align: left;
+}
+.pictorial-news-section {
+	background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+  width: 25%;
+  text-align: center;
 }
 
 .pictorial-news-section img {
